@@ -1,0 +1,22 @@
+$ spark-submit --master 'local[*]' bt17_save.py
+Da luu thanh cong mo hinh RandomForest tai /tmp/rf_model
+
+$ spark-submit --master 'local[*]' bt17_load.py
+Du doan 10 dong dau tien cua tap test:
++-----+----------+
+|label|prediction|
++-----+----------+
+|1.0  |1.0       |
+|1.0  |1.0       |
+|1.0  |1.0       |
+|1.0  |1.0       |
+|1.0  |1.0       |
+|1.0  |1.0       |
+|2.0  |2.0       |
+|3.0  |1.0       |
+|13.0 |2.0       |
+|2.0  |0.0       |
++-----+----------+
+only showing top 10 rows
+
+Accuracy sau khi nap lai mo hinh: 0.3271

@@ -1,0 +1,4 @@
+$ Danh gia 4 do do (accuracy, f1, weightedPrecision, weightedRecall) - seed=42
+Model         | Accuracy |     F1 | WeightedPrecision | WeightedRecall
+Decision Tree |   0.3149 | 0.2509 |            0.3377 |         0.3149
+Random Forest |   0.3271 | 0.2588 |            0.2994 |         0.3271

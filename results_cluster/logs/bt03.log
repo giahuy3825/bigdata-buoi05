@@ -1,0 +1,20 @@
+$ df.select("categories").distinct().count() & groupBy("categories").count()
+Tong so dong sach:         4007
+So gia tri categories:     24
+So gia tri brand:          908
+
+### Top 10 categories pho bien nhat:
++-------------------------+-----+
+|               categories|count|
++-------------------------+-----+
+|               Children's|  713|
+|         Digital Software|  642|
+|    Education & Reference|  454|
+|        Business & Office|  402|
+|      Lifestyle & Hobbies|  362|
+|                Utilities|  241|
+|        Operating Systems|  165|
+|     Antivirus & Security|  160|
+|Education &amp; Reference|  147|
+|                    Music|  121|
++-------------------------+-----+

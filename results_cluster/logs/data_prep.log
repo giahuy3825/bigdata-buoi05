@@ -1,0 +1,5 @@
+Total JSON records: 26790
+Clean CSV (4 fields non-null): 4007 -> /opt/spark/data/amazon_metadata.csv
+With-nulls CSV (kept missing price/rank): 24342 -> /opt/spark/data/amazon_metadata_with_nulls.csv
+-rw-r--r-- 1 sparkuser sparkuser 172K Dec 11 07:18 /opt/spark/data/amazon_metadata.csv
+-rw-r--r-- 1 sparkuser sparkuser 952K Dec 11 07:18 /opt/spark/data/amazon_metadata_with_nulls.csv

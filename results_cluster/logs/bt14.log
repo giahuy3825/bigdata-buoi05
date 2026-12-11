@@ -1,0 +1,8 @@
+$ model_rf.featureImportances & thu nghiem loai bo tung dac trung
+Feature Importances: price=0.2706, salesRank=0.1081, brandIndex=0.6213
+
+Tap dac trung su dung          | Accuracy | Chenh lech so voi day du
+Day du (price,salesRank,brand) |   0.3271 |                  +0.0000
+Bo price (salesRank, brand)    |   0.3109 |                  -0.0162
+Bo salesRank (price, brand)    |   0.3096 |                  -0.0175
+Bo brandIndex (price, rank)    |   0.2880 |                  -0.0390

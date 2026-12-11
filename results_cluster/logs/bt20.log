@@ -1,0 +1,5 @@
+App Name: AmazonMetadataCluster | Master: spark://172.30.0.10:7077
+Decision Tree Accuracy:       0.3149
+Random Forest Accuracy:       0.3271
+Logistic Regression Accuracy: 0.2369
+Tong thoi gian chay tren cum: 23.22 s

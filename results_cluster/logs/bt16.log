@@ -1,0 +1,4 @@
+$ Chay app.py che do local[*] voi numTrees = 50 va 100 (seed=42)
+numTrees | Accuracy | Thoi gian chay (s)
+      50 |   0.3176 |               4.36
+     100 |   0.3257 |               8.40

@@ -1,0 +1,4 @@
+$ So sanh LogisticRegression truoc va sau khi dung weightCol='w' (seed=42)
+Phuong phap             | Accuracy |     F1 | WeightedPrecision | WeightedRecall
+Khong dung trong so     |   0.2382 | 0.1306 |            0.1116 |         0.2382
+Co dung weightCol='w'   |   0.0431 | 0.0413 |            0.0472 |         0.0431

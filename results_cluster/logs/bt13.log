@@ -1,0 +1,9 @@
+$ CrossValidator (numFolds=3, grid: numTrees in {20,50}, maxDepth in {5,10})
+Ket qua tung to hop (cvModel.avgMetrics):
+  numTrees=20, maxDepth=5 -> avgMetric (3-fold CV accuracy) = 0.3515
+  numTrees=20, maxDepth=10 -> avgMetric (3-fold CV accuracy) = 0.4578
+  numTrees=50, maxDepth=5 -> avgMetric (3-fold CV accuracy) = 0.3478
+  numTrees=50, maxDepth=10 -> avgMetric (3-fold CV accuracy) = 0.4755
+Mo hinh tot nhat: numTrees=50, maxDepth=10
+Accuracy tren tap test: 0.4697
+Thoi gian chay 3-fold CV (12 lan fit + 1 refit): 207.10 giay

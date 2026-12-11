@@ -1,0 +1,11 @@
+$ spark-submit --master "local[*]" bt01_read_missing.py
+### Schema cua amazon_metadata_with_nulls.csv:
+root
+ |-- price: string (nullable = true)
+ |-- salesRank: string (nullable = true)
+ |-- brand: string (nullable = true)
+ |-- categories: string (nullable = true)
+
+So dong truoc na.drop(): 25647
+So dong sau na.drop():   4007
+So dong bi loai bo:      21640 (84.38%)

@@ -1,0 +1,6 @@
+$ Bai toan nhi phan cho GBT (median price tren train = 19.95, bo cot price khoi features)
+Model                  | Accuracy | AreaUnderROC (AUC)
+Decision Tree          |   0.7039 |             0.6690
+Random Forest          |   0.7429 |             0.7807
+Logistic Regression    |   0.5168 |             0.5293
+GBTClassifier          |   0.7820 |             0.8017
