@@ -1,0 +1,11 @@
+### Che do 1: local[*]
+[local[*]] Run 1: time=6.13s | accuracy=0.3176
+[local[*]] Run 2: time=4.64s | accuracy=0.3176
+[local[*]] Run 3: time=4.44s | accuracy=0.3176
+[local[*]] Average time (3 runs): 5.07s
+
+### Che do 2: spark://172.30.0.10:7077 (2 workers, 2g, 2 cores)
+[spark://172.30.0.10:7077] Run 1: time=6.98s | accuracy=0.3176
+[spark://172.30.0.10:7077] Run 2: time=4.82s | accuracy=0.3176
+[spark://172.30.0.10:7077] Run 3: time=4.63s | accuracy=0.3176
+[spark://172.30.0.10:7077] Average time (3 runs): 5.48s

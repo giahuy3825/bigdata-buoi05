@@ -1,0 +1,6 @@
+$ So sanh 4 mo hinh tren nhan nhieu lop (24 lop, seed=42)
+Model                  | Accuracy
+Decision Tree          | 0.3149
+Random Forest          | 0.3271
+Logistic Regression    | 0.2369
+Gradient Boosted Trees | None (Loi: An error occurred while calling o764.fit.)

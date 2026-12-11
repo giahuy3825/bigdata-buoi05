@@ -1,0 +1,5 @@
+$ So sanh na.drop() vs Imputer(strategy='median') tren amazon_metadata_with_nulls.csv
+Phuong phap                 | So dong giu lai | Accuracy (RF numTrees=20)
+na.drop() (loai dong thieu) |            4007 |                    0.3271
+Imputer(strategy='median')  |           23037 |                    0.2565
+So dong giu lai them: +19030 dong

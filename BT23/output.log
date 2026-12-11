@@ -1,0 +1,5 @@
+$ Hoi quy du doan price tu (salesRank, brandIndex) — mean(price) tap train = 40.80
+Mo hinh                    |     RMSE |      MAE |       R2
+Co so (du doan trung binh) |    78.14 |    36.59 |  -0.0010
+LinearRegression           |    78.15 |    36.56 |  -0.0013
+RandomForestRegressor      |   142.35 |    82.80 |  -2.3219
