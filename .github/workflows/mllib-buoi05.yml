@@ -1,0 +1,74 @@
+name: Spark MLlib Buoi 05 Lab (BT01-BT25)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: buoi05-ci
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  run-mllib-bt01-bt25:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Python Pillow for terminal screenshots
+        run: |
+          python3 -m pip install --upgrade pip
+          pip3 install pillow
+
+      - name: Prepare results directory
+        run: |
+          mkdir -p results_cluster/logs results_cluster/screenshots
+          chmod -R 777 results_cluster
+          chmod +x cluster-spark/entrypoint.sh cluster-spark/run_all_on_host.sh
+
+      - name: Build and start 3-node Spark 3.5.3 cluster
+        run: |
+          docker compose -f cluster-spark/docker-compose.yml build spark-master
+          docker compose -f cluster-spark/docker-compose.yml up -d --no-build
+          sleep 5
+          docker ps
+
+      - name: Execute BT01 to BT25 on Spark 3.5.3
+        run: |
+          bash cluster-spark/run_all_on_host.sh
+
+      - name: Render terminal screenshots from real logs
+        if: always()
+        run: |
+          python3 cluster-spark/render_terminal_screenshots.py
+          ls -lh results_cluster/screenshots/
+
+      - name: Upload cluster results artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mllib-buoi05-results
+          path: results_cluster/
+          retention-days: 14
+
+      - name: Publish results_cluster to results branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f results_cluster/
+          git commit -m "CI results for Buoi 05 BT01-BT25"
+          git push -f origin results
+
+      - name: Tear down Docker cluster
+        if: always()
+        run: |
+          docker compose -f cluster-spark/docker-compose.yml down -v

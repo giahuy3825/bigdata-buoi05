@@ -1,0 +1,67 @@
+services:
+  spark-master:
+    build: .
+    image: huit-spark-mllib:3.5.3
+    container_name: spark-master
+    hostname: spark-master
+    networks:
+      spark-net:
+        ipv4_address: 172.30.0.10
+    extra_hosts:
+      - "spark-master:172.30.0.10"
+      - "spark-worker1:172.30.0.11"
+      - "spark-worker2:172.30.0.12"
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+      - "4040:4040"
+    volumes:
+      - ../results_cluster:/results
+      - ./scripts:/scripts:ro
+      - spark-shared-data:/opt/spark/data
+
+  spark-worker1:
+    image: huit-spark-mllib:3.5.3
+    container_name: spark-worker1
+    hostname: spark-worker1
+    depends_on:
+      - spark-master
+    networks:
+      spark-net:
+        ipv4_address: 172.30.0.11
+    extra_hosts:
+      - "spark-master:172.30.0.10"
+      - "spark-worker1:172.30.0.11"
+      - "spark-worker2:172.30.0.12"
+    ports:
+      - "8081:8081"
+    volumes:
+      - spark-shared-data:/opt/spark/data
+
+  spark-worker2:
+    image: huit-spark-mllib:3.5.3
+    container_name: spark-worker2
+    hostname: spark-worker2
+    depends_on:
+      - spark-master
+    networks:
+      spark-net:
+        ipv4_address: 172.30.0.12
+    extra_hosts:
+      - "spark-master:172.30.0.10"
+      - "spark-worker1:172.30.0.11"
+      - "spark-worker2:172.30.0.12"
+    ports:
+      - "8082:8081"
+    volumes:
+      - spark-shared-data:/opt/spark/data
+
+networks:
+  spark-net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/16
+
+volumes:
+  spark-shared-data:

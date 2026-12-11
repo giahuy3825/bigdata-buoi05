@@ -1,0 +1,6 @@
+results_cluster/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.docx
+rf_model/
