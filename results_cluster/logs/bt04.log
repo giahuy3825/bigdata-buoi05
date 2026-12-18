@@ -1,0 +1,5 @@
+$ So sanh Decision Tree tren toan bo 24 lop vs Top 5 lop pho bien nhat (seed=42)
+Top 5 categories: ["Children's", 'Digital Software', 'Education & Reference', 'Business & Office', 'Lifestyle & Hobbies']
+- Toan bo 24 lop: Train=3264, Test=743 -> Accuracy = 0.3149
+- Top 5 lop:            Train=2111, Test=462 -> Accuracy = 0.4675
+Chenh lech Accuracy: +0.1526

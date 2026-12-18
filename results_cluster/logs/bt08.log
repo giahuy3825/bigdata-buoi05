@@ -1,0 +1,5 @@
+$ Khao sat numTrees cua RandomForestClassifier (seed=42)
+numTrees | Accuracy | Train Time (s)
+      10 |   0.3271 |           1.17
+      20 |   0.3271 |           1.86
+      50 |   0.3176 |           4.45

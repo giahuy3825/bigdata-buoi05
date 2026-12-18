@@ -1,0 +1,6 @@
+$ Doi chung Data Leakage (seed=42, RandomForest numTrees=20)
+(a) Cach sai (fit Pipeline tren toan bo df -> moi split): Accuracy = 0.3297
+(b) Cach dung (split truoc -> fit Pipeline tren train):   Accuracy = 0.3271
+Chenh lech (Sai - Dung): +0.0027
+(c) So dong test co brand chua gap trong train: 93 / 743 dong (12.52%)
+    handleInvalid="keep" gan tat ca brand la vao chi so du phong brandIndex = 820 (nhom rieng cho brand chua gap).

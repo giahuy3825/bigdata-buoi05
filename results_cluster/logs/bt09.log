@@ -1,0 +1,5 @@
+$ So sanh Logistic Regression (maxIter=50): truoc/sau StandardScaler va Z-score + OneHotEncoder
+Cau hinh                                       | Accuracy | So vong lap hoi tu
+LR tren features goc (chua chuan hoa)          |   0.2382 |                 50
+LR tren scaledFeatures (StandardScaler)        |   0.2382 |                 50
+LR Pipeline day du (Z-score + OneHotEncoder)   |   0.5989 |                 50

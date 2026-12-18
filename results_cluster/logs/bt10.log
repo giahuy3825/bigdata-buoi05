@@ -1,0 +1,6 @@
+$ Khao sat RandomForest (numTrees=20) voi 3 seed: 42, 7, 2024
+Seed | Train rows | Test rows | Accuracy
+  42 |       3264 |       743 |   0.3271
+   7 |       3223 |       784 |   0.3355
+2024 |       3190 |       817 |   0.3684
+Trung binh: 0.3436 | Do lech chuan: 0.0219

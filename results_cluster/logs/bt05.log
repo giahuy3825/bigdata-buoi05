@@ -1,0 +1,5 @@
+$ Khao sat maxDepth cua DecisionTreeClassifier (seed=42)
+maxDepth | Train Accuracy | Test Accuracy | Gap (Train - Test)
+       3 |         0.2843 |        0.2719 |          +0.0124
+       5 |         0.3548 |        0.3149 |          +0.0398
+      10 |         0.5619 |        0.4186 |          +0.1433
